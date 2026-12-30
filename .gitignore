@@ -1,0 +1,15 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 私密配置（数据库密码等，不要提交到 git）
+.env
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db

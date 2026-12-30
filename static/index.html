@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>🍱 美食开箱 · 管理端</title>
+<link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">🍱 美食开箱 <span class="tag">管理端</span></div>
+  <nav class="nav">
+    <button class="nav-btn active" data-page="restaurants">美食饭店库</button>
+    <button class="nav-btn" data-page="groups">美食组 · 箱子</button>
+    <button class="nav-btn" data-page="export">导出分享</button>
+  </nav>
+</header>
+
+<main id="page-restaurants" class="page">
+  <div class="toolbar">
+    <div class="chips" id="tagChips"></div>
+    <div class="toolbar-right">
+      <input id="searchInput" class="search" type="search" placeholder="🔍 模糊搜索饭馆名称…">
+      <button id="addRestBtn" class="primary">＋ 添加饭馆</button>
+    </div>
+  </div>
+  <div class="count" id="restCount"></div>
+  <div class="table-wrap">
+    <table class="rest-table">
+      <thead>
+        <tr><th>名称</th><th>标签</th><th>人均(¥)</th><th>备注</th><th class="op">操作</th></tr>
+      </thead>
+      <tbody id="restBody"></tbody>
+    </table>
+  </div>
+</main>
+
+<main id="page-groups" class="page" hidden>
+  <div class="toolbar">
+    <h2 class="page-title">美食组（箱子）</h2>
+    <button id="addGroupBtn" class="primary">＋ 新建美食组</button>
+  </div>
+  <div class="count" id="groupCount"></div>
+  <div class="group-grid" id="groupGrid"></div>
+</main>
+
+<main id="page-export" class="page" hidden>
+  <div class="export-card">
+    <h2>📤 导出离线分享文件</h2>
+    <p>导出一个<b>独立的 HTML 文件</b>，发给朋友后，他们<b>无需联网、无需安装</b>，手机 / 电脑浏览器直接打开就能开箱抽奖。文件里打包的是<b>当前最新</b>的美食库与美食组。</p>
+    <p class="hint" id="exportSummary">正在统计…</p>
+    <button id="exportBtn" class="primary big">⬇ 生成并下载分享文件</button>
+    <p class="hint">每次内容更新后，重新点一次导出、把新文件再发出去，就是「最新美食库的新链接」。</p>
+  </div>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" id="modalBox"></div>
+</div>
+
+<script src="/static/lottery.js"></script>
+<script src="/static/admin.js"></script>
+</body>
+</html>
