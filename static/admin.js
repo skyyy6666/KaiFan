@@ -432,7 +432,7 @@
       a.href = url;
       var d = new Date();
       var pad = function (n) { return (n < 10 ? '0' : '') + n; };
-      a.download = '美食开箱-分享-' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '.html';
+      a.download = '开饭-分享-' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '.html';
       document.body.appendChild(a);
       a.click();
       a.remove();

@@ -23,7 +23,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="美食开箱", lifespan=lifespan)
+app = FastAPI(title="开饭 Kaifan", lifespan=lifespan)
 
 
 # ---------- 请求模型 ----------
