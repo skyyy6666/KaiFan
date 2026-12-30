@@ -29,7 +29,7 @@ _load_dotenv(os.path.join(_BASE_DIR, ".env"))
 # MySQL 连接
 MYSQL_HOST = os.environ.get("FOOD_MYSQL_HOST", "127.0.0.1")
 MYSQL_PORT = int(os.environ.get("FOOD_MYSQL_PORT", "3306"))
-MYSQL_USER = os.environ.get("FOOD_MYSQL_USER", "root")
+MYSQL_USER = os.environ.get("FOOD_MYSQL_USER", "")
 MYSQL_PASSWORD = os.environ.get("FOOD_MYSQL_PASSWORD", "")
 MYSQL_DB = os.environ.get("FOOD_MYSQL_DB", "food_lottery")
 

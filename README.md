@@ -48,13 +48,13 @@ Python (FastAPI) + MySQL + 原生单页前端（无构建步骤）。
 
 ## 配置
 
-数据库连接等敏感信息放在项目根目录的 `.env` 文件里（该文件已被 `.gitignore` 忽略，不会提交到 git）。首次使用请把 `.env.example` 复制为 `.env`，填入你自己的 MySQL 密码：
+数据库连接等敏感信息放在项目根目录的 `.env` 文件里（该文件已被 `.gitignore` 忽略，不会提交到 git）。首次使用请把 `.env.example` 复制为 `.env`，填入你自己的 MySQL 用户名和密码（地址、端口、库名都有默认值，一般不用改）：
 
 | 变量 | 默认值 | 说明 |
 | --- | --- | --- |
 | `FOOD_MYSQL_HOST` | 127.0.0.1 | MySQL 地址 |
 | `FOOD_MYSQL_PORT` | 3306 | MySQL 端口 |
-| `FOOD_MYSQL_USER` | root | MySQL 用户名 |
+| `FOOD_MYSQL_USER` | （无） | MySQL 用户名，在 `.env` 中配置 |
 | `FOOD_MYSQL_PASSWORD` | （无） | MySQL 密码，在 `.env` 中配置 |
 | `FOOD_MYSQL_DB` | food_lottery | 数据库名 |
 | `FOOD_HOST` | 0.0.0.0 | 监听地址 |
